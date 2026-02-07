@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="application-name" content="Stardew Swapper" />
+    <meta name="title" content="Stardew Swapper" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Stardew Swapper
+    </title>
+    <script src="main.js"></script>
+</head>
+
+<body>
+    <h1>Stardew Swapper</h1>
+    <div>
+        <p>Here you can upload a Stardew Valley 1.6 multiplayer save directory and swap the host with another player.
+        </p>
+        <p>USE AT YOUR OWN RISK. THIS HAS NOT BEEN FULLY TESTED AND IT MAY BRICK YOUR SAVE.</p>
+        <p>MAKE BACKUPS BEFORE USING.</p>
+        <br>
+        <p>I am aware this web page could be the ugliest webpage in the history of webpages, but I cannot be bothered
+            making it look nice. I have other more important things to do in my life. Like playing Stardew Valley.</p>
+        <p>Ah, sorry for the flashbang. :)</p>
+        <br>
+    </div>
+
+    <p><b id="info"></b></p>
+
+    <label for="file-loader">Choose a Stardew Valley 1.6 save file:</label>
+    <input type="file" id="file-loader" name="file-loader" webkitdirectory directory />
+
+    <div><span>Host name:</span><span id="host-name"></span></div>
+    <label for="players">Swap host with:</label>
+    <select name="players" id="players">
+        <option value="">Choose a player</option>
+    </select>
+    <button id="btn">Swap and download</button>
+
+</body>
+
+</html>

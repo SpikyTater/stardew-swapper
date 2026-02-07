@@ -1,0 +1,7 @@
+.vscode/
+build/
+node_modules/
+study/
+test_files/
+*.cmd
+scripts/test2.js

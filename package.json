@@ -1,0 +1,39 @@
+{
+    "name": "stardew-swapper",
+    "version": "0.0.1",
+    "description": "Script and webpage to swap the host of a Stardew Valley multiplayer save file",
+    "homepage": "https://github.com/SpikyTater/stardew-swapper#readme",
+    "bugs": {
+        "url": "https://github.com/SpikyTater/stardew-swapper/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/SpikyTater/stardew-swapper.git"
+    },
+    "license": "SEE LICENSE IN LICENSE.txt",
+    "author": "SpikyTater",
+    "type": "module",
+    "main": "src/main.js",
+    "scripts": {
+        "build": "node scripts/build.js && rollup --c --no-stdin",
+        "build:dev": "node scripts/build.js && rollup --c --no-stdin --config_debug",
+        "test": "vitest",
+        "test2": "node scripts/test2.js"
+    },
+    "private": true,
+    "devDependencies": {
+        "@babel/preset-env": "^7.29.0",
+        "@rollup/plugin-babel": "^6.1.0",
+        "@rollup/plugin-commonjs": "^29.0.0",
+        "@rollup/plugin-node-resolve": "^16.0.3",
+        "@rollup/plugin-terser": "^0.4.4",
+        "core-js": "^3.48.0",
+        "rollup": "^4.57.1",
+        "rollup-plugin-polyfill-node": "^0.13.0",
+        "vitest": "^4.0.18"
+    },
+    "dependencies": {
+        "jszip": "^3.10.1",
+        "xml2js": "^0.6.2"
+    }
+}
